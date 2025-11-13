@@ -1,0 +1,10 @@
+Repository URL: https://github.com/AntonioCarlosSectionD/ShoppingCartRedux
+Student Name: Antonio Carlos
+Student ID: N01697374
+Lab: CPAN 213 - Lab 7
+Date: November 12, 2025
+Advanced Redux features implemented:
+- Product list with loaded products
+- Product added to cart
+- Cart with items
+- Cart with quantities
